@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Mathematics | PhD Student | University of Hamburg
+subtitle: Mathematics | Postdoc | University of Padua
 #<a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 profile:
   align: right
@@ -10,9 +10,9 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Department of Mathematics</p>
-    <p>University of Hamburg</p>
-    <p>Bundesstraße 55, 20146</p>
-    <p>Office 214, Geomatikum</p>
+    <p>University of Padua</p>
+    <p>Via Trieste 63, 35131</p>
+    <p>Office 5BC11</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -29,9 +29,10 @@ latest_posts:
 
 ---
 
-Welcome! I am Eduardo Hafemann, a PhD student in Mathematics at the University of Hamburg (UHH), supervised by [Melanie Graf](https://grafmelanie.wordpress.com/) and co-supervised by [Eleni-Alexandra Kontou](https://sites.google.com/site/elenialexandrakontou/). 
+Welcome! I am Eduardo Hafemann, a postdoctoral researcher at the University of Padua, mentored by [Mattia Fogagnolo](https://sites.google.com/view/mattiafogagnolo/).
 
-In November 2026, I will start a postdoctoral research position at the University of Padova, mentored by [Mattia Fogagnolo](https://sites.google.com/view/mattiafogagnolo/).
+
+I completed my PhD in Mathematics at the University of Hamburg (UHH) under the supervision of [Melanie Graf](https://grafmelanie.wordpress.com/) and the co-supervision of [Eleni-Alexandra Kontou](https://sites.google.com/site/elenialexandrakontou/). 
 
 I am interested in geometric analysis and mathematical relativity, mostly in geometric inequalities, positive mass theorems, and low-regularity techniques.
 
@@ -39,5 +40,5 @@ I received my MSc in Mathematics, supervised by [Ivan Pontual Costa e Silva](htt
 
 My CV is [here](/assets/pdf/CV.pdf), and my publications are listed [here](/publications).
 
-Email: eduardo [dot] hafemann [at] uni-hamburg [dot] de
+Email: eduardo [dot] hafemann [at] unipd [dot] it
 
